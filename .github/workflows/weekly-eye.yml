@@ -8,6 +8,11 @@ on:
     # UTC 01:00 = 北京时间 09:00（每周一）
     - cron: '0 1 * * 1'
   workflow_dispatch:   # 手动点一次立即验证（可传 week_tag 覆盖周序号）
+    inputs:
+      week_tag:
+        description: '覆盖周序号，如 2026-W49；留空按当前日期算'
+        required: false
+        default: ''
 
 permissions:
   contents: read
