@@ -1,4 +1,4 @@
-name: 瞰势·两网眼定期发（每周补一条门面网眼）
+name: 瞰势·定期发（每周一条网眼 Issue + 一篇博客 + 心跳保活）
 
 # 完全零成本：公开/私有仓库 GitHub Actions 免费额度；每周一次约 5 秒。
 # 零外部密钥：用 Actions 内置 GITHUB_TOKEN（issues: write + contents: write 心跳保活），不读保险库、不打印凭据。
@@ -32,6 +32,13 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           WEEK_TAG: ${{ github.event.inputs.week_tag || '' }}
         run: node scripts/weekly-eye.mjs
+
+      - name: 博客定时发一篇文章（幂等·套用站点现有样式）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          WEEK_TAG: ${{ github.event.inputs.week_tag || '' }}
+        run: node scripts/blog-post.mjs
 
       - name: 保活心跳（每周一次真实 commit，防 60 天无活动停摆）
         env:
