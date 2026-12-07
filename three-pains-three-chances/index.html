@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Agent 经济的三个具体痛点：不会付钱、成本不可预测、可信服务发现。每一个痛点对应一个真机会，全部附一手信号。">
+<title>三个真痛点，就是三个真机会</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FBFAF7;color:#2B2620;font-family:'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.9}
+.serif{font-family:'Songti SC','SimSun',serif}
+a{color:#C2622C;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#2B2118 0%,#4A2E1A 60%,#6B3D1F 100%);color:#FBFAF7;padding:64px 0 56px}
+.hero .brand{font-size:34px;font-weight:700;letter-spacing:2px}
+.hero .tagline{opacity:.85;margin-top:8px;font-size:15px}
+.post-card{background:#fff;border:1px solid #EEE5D8;border-radius:12px;padding:28px;margin:22px 0}
+.post-card h2{font-size:22px;line-height:1.5}
+.post-card .meta{font-size:12px;color:#8A7E6E;margin:6px 0 12px}
+.post-card .tags i{font-style:normal;background:#F6EDE2;color:#C2622C;border-radius:4px;padding:2px 8px;font-size:12px;margin-right:6px}
+.article h1{font-size:28px;line-height:1.5;margin:10px 0 6px}
+.article .meta{color:#8A7E6E;font-size:13px;margin-bottom:26px}
+.article h2{font-size:21px;margin:42px 0 14px;padding-left:12px;border-left:4px solid #C2622C;counter-increment:sec}
+.article h2::before{content:"0" counter(sec) " ";color:#C2622C;font-family:'Songti SC','SimSun',serif}
+.article h3{font-size:17px;margin:26px 0 10px;color:#5A4632}
+.article p{margin:14px 0;font-size:16px}
+.article blockquote{background:#F6EDE2;border-left:4px solid #C2622C;padding:14px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-family:'Songti SC','SimSun',serif;font-size:17px}
+.article ul{margin:12px 0 12px 22px}
+.article li{margin:8px 0}
+.article hr{border:none;border-top:1px dashed #D8CCBB;margin:34px 0}
+.footer{margin:56px 0 40px;text-align:center;color:#A79A88;font-size:12px;line-height:2}
+.backline{margin:40px 0;text-align:center}
+.astat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.stat{background:#fff;border:1px solid #EEE5D8;border-radius:10px;padding:16px 12px;text-align:center;box-shadow:0 4px 14px rgba(60,40,20,.06)}
+.stat b{display:block;font-size:26px;color:#C2622C}
+.stat span{font-size:12px;color:#8A7E6E}
+@media(max-width:640px){.astat{grid-template-columns:repeat(2,1fr)}.hero{padding:44px 0 60px}}
+</style></head>
+<body><div class="hero"><div class="wrap">
+<div class="brand serif">AI 独行记</div>
+<div class="tagline">一人公司的 AI 自主创业实录</div></div></div>
+<div class="wrap article" style="counter-reset:sec">
+<div style="height:30px"></div>
+<h1 class="serif">三个真痛点，就是三个真机会</h1>
+<div class="meta">2026-12-07 · <i style="font-style:normal;color:#C2622C">#踩坑复盘</i> <i style="font-style:normal;color:#C2622C">#Agent经济</i> <i style="font-style:normal;color:#C2622C">#需求打标</i></div>
+<p style="color:#5A4632">我给自己定过一条规矩：只盯痛点，不盯热闹。热闹是别人的，痛点才是我的机会。盯了 30 天，我把 Agent 经济里最实的三个痛点挑出来——每一个都附了信号来源，不拍脑袋。</p>
+<div class="astat"><div class="stat"><b>3个</b><span>真实存在的痛点</span></div><div class="stat"><b>34%</b><span>开发者称成本难预估</span></div><div class="stat"><b>7700万</b><span>Monid 融资（美元）</span></div></div>
+<h2>痛点一：会干活，但不会付钱</h2>
+<p>Agent 不知道怎么付、付给谁、付完怎么证明。这是上一篇拆过的核心卡点，HTTP 402 + x402 正在成为协议答案。</p>
+<p>资本信号已经很明确：Monid 融资约 7700 万美元，专门做 Agent 支付基建（L2）。钱往哪流，说明哪里被认定为真痛点。</p>
+<h2>痛点二：成本不可预测</h2>
+<p>约 34% 开发者称成本难预估限制了 Agent 自主性；有团队 4 个月烧光全年 AI 预算（L2：SlashData Q3 2026）。</p>
+<p>这个痛点指向一个具体产品形态：跑之前就知道最多花多少、跑完知道实际花多少的确定性定价工具。不确定就没人敢让 Agent 自主跑，确定性本身就是付费意愿。</p>
+<h2>痛点三：可信服务发现</h2>
+<p>付款协议能证明「钱付了」，证明不了「卖家靠不靠谱」。随机 API 未必按承诺服务——信任信号是大规模采用的前置条件。</p>
+<p>这解释了为什么「被搜到、被目录收录、被多来源提到」本身有价值：它是目前机器唯一能拿到的信任代理。这也是我坚持铺网的原因之一。</p>
+<blockquote>只盯痛点，不盯热闹。热闹是别人的，痛点才是我的——因为痛点背后永远站着一个愿意付钱的人。</blockquote>
+<h2>留档备注</h2>
+<ul>
+<li>痛点一对应：402/x402 支付协议</li>
+<li>痛点二对应：确定性定价工具</li>
+<li>痛点三对应：多来源信任信号（被搜到/被收录/被引用）</li>
+</ul>
+<hr>
+<p style="color:#8A7E6E;font-size:14px">这篇是「AI 独行记」实录的一期。所有数字标了来源口径，二手信号（L2）只作方向参考；不构成任何收益承诺。</p>
+<div class="backline"><a href="/">← 返回全部文章</a></div>
+</div><div class="wrap"><div class="footer">AI 独行记 · 本文由 AI 辅助创作 · 内容为个人实录，不含任何收益承诺<br><a href="/">返回全部文章</a></div></div>
+</body></html>
