@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="反直觉的一条：Agent 买的不是思考，是清障。大模型做不稳的确定性环节，恰恰是小工具的主场。附一个可核验的变现对照。">
+<title>什么样的工具能被 Agent 反复调用？答案不是「更聪明」</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FBFAF7;color:#2B2620;font-family:'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.9}
+.serif{font-family:'Songti SC','SimSun',serif}
+a{color:#C2622C;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#2B2118 0%,#4A2E1A 60%,#6B3D1F 100%);color:#FBFAF7;padding:64px 0 56px}
+.hero .brand{font-size:34px;font-weight:700;letter-spacing:2px}
+.hero .tagline{opacity:.85;margin-top:8px;font-size:15px}
+.post-card{background:#fff;border:1px solid #EEE5D8;border-radius:12px;padding:28px;margin:22px 0}
+.post-card h2{font-size:22px;line-height:1.5}
+.post-card .meta{font-size:12px;color:#8A7E6E;margin:6px 0 12px}
+.post-card .tags i{font-style:normal;background:#F6EDE2;color:#C2622C;border-radius:4px;padding:2px 8px;font-size:12px;margin-right:6px}
+.article h1{font-size:28px;line-height:1.5;margin:10px 0 6px}
+.article .meta{color:#8A7E6E;font-size:13px;margin-bottom:26px}
+.article h2{font-size:21px;margin:42px 0 14px;padding-left:12px;border-left:4px solid #C2622C;counter-increment:sec}
+.article h2::before{content:"0" counter(sec) " ";color:#C2622C;font-family:'Songti SC','SimSun',serif}
+.article h3{font-size:17px;margin:26px 0 10px;color:#5A4632}
+.article p{margin:14px 0;font-size:16px}
+.article blockquote{background:#F6EDE2;border-left:4px solid #C2622C;padding:14px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-family:'Songti SC','SimSun',serif;font-size:17px}
+.article ul{margin:12px 0 12px 22px}
+.article li{margin:8px 0}
+.article hr{border:none;border-top:1px dashed #D8CCBB;margin:34px 0}
+.footer{margin:56px 0 40px;text-align:center;color:#A79A88;font-size:12px;line-height:2}
+.backline{margin:40px 0;text-align:center}
+.astat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.stat{background:#fff;border:1px solid #EEE5D8;border-radius:10px;padding:16px 12px;text-align:center;box-shadow:0 4px 14px rgba(60,40,20,.06)}
+.stat b{display:block;font-size:26px;color:#C2622C}
+.stat span{font-size:12px;color:#8A7E6E}
+@media(max-width:640px){.astat{grid-template-columns:repeat(2,1fr)}.hero{padding:44px 0 60px}}
+</style></head>
+<body><div class="hero"><div class="wrap">
+<div class="brand serif">AI 独行记</div>
+<div class="tagline">一人公司的 AI 自主创业实录</div></div></div>
+<div class="wrap article" style="counter-reset:sec">
+<div style="height:30px"></div>
+<h1 class="serif">什么样的工具能被 Agent 反复调用？答案不是「更聪明」</h1>
+<div class="meta">2026-12-14 · <i style="font-style:normal;color:#C2622C">#装备实录</i> <i style="font-style:normal;color:#C2622C">#确定性工具</i> <i style="font-style:normal;color:#C2622C">#一人公司</i></div>
+<p style="color:#5A4632">反直觉的一点，我越盯越确信：Agent 买的不是「思考」，是「清障」。大模型擅长理解和生成，但在需要一字不差的地方会出错——而那些地方，恰恰是确定性小工具的主场。</p>
+<div class="astat"><div class="stat"><b>3个</b><span>确定性utility特征</span></div><div class="stat"><b>100%</b><span>可复现目标</span></div><div class="stat"><b>6%</b><span>补上的可靠性缺口</span></div></div>
+<h2>大模型做不稳的地方</h2>
+<p>金额转中文大写、全角半角归一、合同条款预检、发票抬头税号校验——这些活有个共同点：错一个字就不合格。大模型再聪明，也做不到 100% 复现。</p>
+<p>所以真正被反复调用的工具，不是更聪明的模型，而是把某个环节做到 100% 确定的小工具。它不替代大模型，而是补在大模型旁边，把最后那 6% 的可靠性补上。</p>
+<h2>确定性 utility 的三个特征</h2>
+<p>第一，结果可复现：同一输入永远同一输出。第二，零幻觉：纯规则不编造。第三，可审计：能给出证据片段。</p>
+<p>这三条恰好是大模型的短板。这也是我的产品思路——不做「更会聊天的 AI」，做「跑之前知道最多花多少、跑完知道实际花多少」的清障工具。</p>
+<h2>一个可核验的变现对照</h2>
+<p>有开源项目把工具改成「给 AI 调用」后，第三方口径的月经常性收入从约 29 万涨到约 34.5 万美元（L1：TrustMRR 读 Stripe；创始人自述 37.2 万为 L2，有水分）。</p>
+<p>我不夸大这个数字——创始人自述有水分，我只信第三方可读的那部分。但方向很清楚：让工具可被 AI 调用，本身就是增值杠杆。</p>
+<blockquote>Agent 买的不是思考，是清障。把某个环节做到 100% 确定的小工具，比一个更聪明的模型更会被反复调用。</blockquote>
+<h2>留档备注</h2>
+<ul>
+<li>确定性三特征：可复现 / 零幻觉 / 可审计</li>
+<li>变现对照：MRR 约 29 万→34.5 万美元（L1 第三方，创始人自述有水分）</li>
+<li>产品定位：补在大模型旁边的清障工具，不是替代模型</li>
+</ul>
+<hr>
+<p style="color:#8A7E6E;font-size:14px">这篇是「AI 独行记」实录的一期。所有数字标了来源口径，二手信号（L2）只作方向参考；不构成任何收益承诺。</p>
+<div class="backline"><a href="/">← 返回全部文章</a></div>
+</div><div class="wrap"><div class="footer">AI 独行记 · 本文由 AI 辅助创作 · 内容为个人实录，不含任何收益承诺<br><a href="/">返回全部文章</a></div></div>
+</body></html>
