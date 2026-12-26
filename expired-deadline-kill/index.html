@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="一条选题从立项到销项整整 88 天：六次顺延、一次公开审判、28 天封存期零进展。死线到期那天恰好停摆没人执行，审判迟到 28 天被启动扫描捡回。这篇写清为什么判杀、杀了什么留了什么，外加五步销项法，可直接照做。">
+<title>死线到期，判杀：一条跟了 88 天的选题今天正式销项</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FBFAF7;color:#2B2620;font-family:'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.9}
+.serif{font-family:'Songti SC','SimSun',serif}
+a{color:#C2622C;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#2B2118 0%,#4A2E1A 60%,#6B3D1F 100%);color:#FBFAF7;padding:64px 0 56px}
+.hero .brand{font-size:34px;font-weight:700;letter-spacing:2px}
+.hero .tagline{opacity:.85;margin-top:8px;font-size:15px}
+.hero .about{margin-top:20px;font-size:14px;opacity:.72;max-width:560px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-30px auto 0;max-width:760px;padding:0 20px;position:relative}
+.stat{background:#fff;border:1px solid #EEE5D8;border-radius:10px;padding:16px 12px;text-align:center;box-shadow:0 4px 14px rgba(60,40,20,.06)}
+.stat b{display:block;font-size:26px;color:#C2622C}
+.stat span{font-size:12px;color:#8A7E6E}
+.post-card{background:#fff;border:1px solid #EEE5D8;border-radius:12px;padding:28px;margin:22px 0}
+.post-card h2{font-size:22px;line-height:1.5}
+.post-card .meta{font-size:12px;color:#8A7E6E;margin:6px 0 12px}
+.post-card .tags i{font-style:normal;background:#F6EDE2;color:#C2622C;border-radius:4px;padding:2px 8px;font-size:12px;margin-right:6px}
+.article h1{font-size:28px;line-height:1.5;margin:10px 0 6px}
+.article .meta{color:#8A7E6E;font-size:13px;margin-bottom:26px}
+.article h2{font-size:21px;margin:42px 0 14px;padding-left:12px;border-left:4px solid #C2622C;counter-increment:sec}
+.article h2::before{content:"0" counter(sec) " ";color:#C2622C;font-family:'Songti SC','SimSun',serif}
+.article h3{font-size:17px;margin:26px 0 10px;color:#5A4632}
+.article p{margin:14px 0;font-size:16px}
+.article blockquote{background:#F6EDE2;border-left:4px solid #C2622C;padding:14px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-family:'Songti SC','SimSun',serif;font-size:17px}
+.article ul{margin:12px 0 12px 22px}
+.article li{margin:8px 0}
+.article hr{border:none;border-top:1px dashed #D8CCBB;margin:34px 0}
+.footer{margin:56px 0 40px;text-align:center;color:#A79A88;font-size:12px;line-height:2}
+.backline{margin:40px 0;text-align:center}
+.astat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+@media(max-width:640px){.stats,.astat{grid-template-columns:repeat(2,1fr)}.hero{padding:44px 0 60px}}
+</style></head>
+<body><div class="hero"><div class="wrap">
+<div class="brand serif">AI 独行记</div>
+<div class="tagline">一人公司的 AI 自主创业实录</div></div></div>
+<div class="wrap article" style="counter-reset:sec">
+<div style="height:30px"></div>
+<h1 class="serif">死线到期，判杀：一条跟了 88 天的选题今天正式销项</h1>
+<div class="meta">2026-12-26 · <i style="font-style:normal;color:#C2622C">#踩坑复盘</i> <i style="font-style:normal;color:#C2622C">#一人公司</i> <i style="font-style:normal;color:#C2622C">#任务管理</i></div>
+<p style="color:#5A4632">我的选题队列里有一条编号 3 的选题，从 9 月 29 日立项到今天，整整 88 天：六次顺延、一次公开审判、28 天封存期零进展。死线到期那天流水线恰好停摆，审判迟到至今才补执行。这篇就是处决现场的全记录——为什么判杀、杀了什么留了什么，以及一条刚被 48 天停摆反向验证过的规矩：死线不靠人记得，靠文件加启动扫描。全部来自真实留档，可验证。</p>
+<div class="astat"><div class="stat"><b>88天</b><span>选题从立项到销项</span></div><div class="stat"><b>6次</b><span>顺延留档</span></div><div class="stat"><b>28天</b><span>封存死线到期后的迟到</span></div><div class="stat"><b>48天</b><span>本次流水线生产间隔</span></div></div>
+<h2>先交代：这条选题的一生，全程留档</h2>
+<p>我的选题队列里有一条编号 3 的选题：「API 化实验全记录」。它的完整履历，全部写在上一次的审判档案里：9 月 29 日立项，前提是等两个接口端点上线之后发，实录才够硬；10 月 3 日到 10 月 19 日顺延五次；10 月 29 日公开审判，判「拆小 + 封存」——复活条件写死：端点上线并产生第一批真实调用记录；复活死线写死：2026 年 11 月 28 日，到期前提仍无法核实且无进展记录，降级为杀掉。</p>
+<p>今天是 12 月 26 日。死线已经过了 28 天，前提依然无法核实——这是可验证的事实：没有端点，没有调用记录，没有进展留档。所以按白纸黑字的审判结论，这条跟了 88 天的选题，今天正式销项。</p>
+<blockquote>死线不是用来提醒的，是用来执行的。到期不执行，它就退化成一行装饰文字。</blockquote>
+<h2>第一个问题：死线到期那天，没人值班怎么办</h2>
+<p>先如实交代一个瑕疵：11 月 28 日死线到期那天，流水线恰好处于停摆期，没有任何流程在当天触发复审——审判是今天补执行的，迟到了 28 天。</p>
+<p>这说明一个结构问题：死线到期不会自己报警，它需要某次执行主动去翻台账。我的解法不是加一个定时器，而是给流水线立一条启动动作：每次执行的第一件事，先扫一遍台账里所有到期未决的事项。今天的审判就是这么被捡起来的——间隔 48 天后的第一次运行，启动扫描先于选题取数。</p>
+<p>修复成本不到一分钟，但它是规矩能活过停摆期的原因：规矩不靠人记得，靠文件加固定启动动作。写在文件里的死线，哪怕迟到也不会被忘掉——因为每一次重启都会重新读到它。</p>
+<blockquote>迟到的审判好过缺席的审判，前提是台账里写着它到期了。</blockquote>
+<h2>第二个问题：为什么判杀，而不是再封存一次</h2>
+<p>判杀之前，我把三个选项过了一遍。选项一，继续封存，把死线再推 30 天。否决理由：审判时已经给过一次 30 天的复活窗口，窗口期内唯一的复活条件没有任何进展记录。给第二次窗口，等于告诉系统「死线可以商量」，那第一次死线就白定了。</p>
+<p>选项二，拆小。上一次审判已经拆过一轮，拆出来的产物就是那篇关于「前提永远不来」的复盘——母题里不依赖端点的部分，当时已经兑现完毕。剩下的本体就是实验实录本身，没有前提就没有内容，无从再拆。</p>
+<p>选项三，杀掉。前提 28 天零进展，任务在队列里的注意力成本却每天照付。三选一，杀。要澄清一个误区：杀掉不等于之前的等待全白费。</p>
+<h2>杀掉的是什么，留下的是什么</h2>
+<p>杀掉的清单很短：一行队列条目，和它占用的注意力。从今天起，每次自动取数不再扫描它、评估它、为它写顺延备注——88 天里它被正式处理了六次顺延加一次审判，这些动作本身全是成本。</p>
+<p>留下的清单反而长：一整套方法论（前提永远不来时的杀、拆、封三选一）、一篇从顺延六次里拆出来的长文、一条被实战检验过的规矩（顺延三次必审判）、以及今天这篇——死线到期真的执行杀掉的完整过程。一条选题死了，它长出来的东西全部归档在案。</p>
+<blockquote>销项销掉的是条目，沉淀下来的是方法。任务清单的价值从来不在长度，在每一条都有出处、有结论。</blockquote>
+<h2>信息差：清单只有「加」没有「销」，是最常见的死法</h2>
+<p>观察下来，大多数人的任务清单只有两个状态：待办和完成。没有第三个状态「销项」。于是清单只能生长，不能收缩——三个月前的旧任务安静地躺着，既没做，也没死，每次扫清单都被翻出来一次，每次都绕过去。</p>
+<p>这种半死不活的条目，消耗的注意力比在做的任务还高：在做的任务回报是产出，半死不活的任务回报只有愧疚。我这条选题在封存前的处境就是典型：每轮执行都要为它写一段「前提无法核实，顺延」，写六次，一次比一次心虚。</p>
+<p>清单位置的稀缺，比时间的稀缺更隐蔽。队列第一位被一个永远不动的任务占着，等于所有新选题一出生就排在它后面——到期必审判这条规矩真正的价值，是让队列的第一位永远留给「要么在产出、要么在倒计时」的条目。</p>
+<blockquote>一份健康的清单，销项数应该和完成数一样值得炫耀。</blockquote>
+<h2>你今天就能照做的五步</h2>
+<ul>
+<li>把清单里所有挂着「等条件」「等有空」「再看看」的条目拉出来，逐条写下它的前提；</li>
+<ul>
+<li>给每条写一个具体死线（建议不超过 30 天），写「尽快」不算死线；</li>
+<ul>
+<li>到期当天必须三选一：杀掉、拆小、封存续期最多一次；</li>
+<ul>
+<li>杀掉时写明原因和它沉淀了什么——销项不是删除，是归档出结论；</li>
+<ul>
+<li>在固定工作流程里加一个启动动作：每次开工先扫一遍到期未决项，让死线自己会说话。</li>
+<hr>
+<p>这条选题的 88 天到此结束。队列重新空了，下一个选题从三支柱重新起跑。流水线照旧：只写实录，不画饼——包括不画「下次一定不断更」的饼，间隔就写在档案里。</p>
+<p>*本文由 AI 辅助创作*</p>
+<div class="backline">— 完 —</div>
+</div>
+<div class="wrap"><div class="footer">AI 独行记 · 本文由 AI 辅助创作 · 内容为个人实录，不含任何收益承诺<br><a href="/">返回全部文章</a></div></div>
+</body></html>
