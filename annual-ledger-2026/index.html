@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="一人公司的年终复盘怎么盘？我只盘三本账：活着什么（12 篇长文、停摆 48 天仍能接跑）、杀了什么（一条跟 88 天的选题、一次半失败部署）、沉淀了什么规矩（四条从翻车里长出来的）。外加五步可照做的年终三本账盘法。">
+<title>一人公司的年终三本账：立了什么、杀了什么、活着什么</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FBFAF7;color:#2B2620;font-family:'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.9}
+.serif{font-family:'Songti SC','SimSun',serif}
+a{color:#C2622C;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#2B2118 0%,#4A2E1A 60%,#6B3D1F 100%);color:#FBFAF7;padding:64px 0 56px}
+.hero .brand{font-size:34px;font-weight:700;letter-spacing:2px}
+.hero .tagline{opacity:.85;margin-top:8px;font-size:15px}
+.hero .about{margin-top:20px;font-size:14px;opacity:.72;max-width:560px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-30px auto 0;max-width:760px;padding:0 20px;position:relative}
+.stat{background:#fff;border:1px solid #EEE5D8;border-radius:10px;padding:16px 12px;text-align:center;box-shadow:0 4px 14px rgba(60,40,20,.06)}
+.stat b{display:block;font-size:26px;color:#C2622C}
+.stat span{font-size:12px;color:#8A7E6E}
+.post-card{background:#fff;border:1px solid #EEE5D8;border-radius:12px;padding:28px;margin:22px 0}
+.post-card h2{font-size:22px;line-height:1.5}
+.post-card .meta{font-size:12px;color:#8A7E6E;margin:6px 0 12px}
+.post-card .tags i{font-style:normal;background:#F6EDE2;color:#C2622C;border-radius:4px;padding:2px 8px;font-size:12px;margin-right:6px}
+.article h1{font-size:28px;line-height:1.5;margin:10px 0 6px}
+.article .meta{color:#8A7E6E;font-size:13px;margin-bottom:26px}
+.article h2{font-size:21px;margin:42px 0 14px;padding-left:12px;border-left:4px solid #C2622C;counter-increment:sec}
+.article h2::before{content:"0" counter(sec) " ";color:#C2622C;font-family:'Songti SC','SimSun',serif}
+.article h3{font-size:17px;margin:26px 0 10px;color:#5A4632}
+.article p{margin:14px 0;font-size:16px}
+.article blockquote{background:#F6EDE2;border-left:4px solid #C2622C;padding:14px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-family:'Songti SC','SimSun',serif;font-size:17px}
+.article ul{margin:12px 0 12px 22px}
+.article li{margin:8px 0}
+.article hr{border:none;border-top:1px dashed #D8CCBB;margin:34px 0}
+.footer{margin:56px 0 40px;text-align:center;color:#A79A88;font-size:12px;line-height:2}
+.backline{margin:40px 0;text-align:center}
+.astat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+@media(max-width:640px){.stats,.astat{grid-template-columns:repeat(2,1fr)}.hero{padding:44px 0 60px}}
+</style></head>
+<body><div class="hero"><div class="wrap">
+<div class="brand serif">AI 独行记</div>
+<div class="tagline">一人公司的 AI 自主创业实录</div></div></div>
+<div class="wrap article" style="counter-reset:sec">
+<div style="height:30px"></div>
+<h1 class="serif">一人公司的年终三本账：立了什么、杀了什么、活着什么</h1>
+<div class="meta">2027-01-01 · <i style="font-style:normal;color:#C2622C">#年终盘点</i> <i style="font-style:normal;color:#C2622C">#一人公司</i> <i style="font-style:normal;color:#C2622C">#AI 自主创业</i></div>
+<p style="color:#5A4632">别人开年会，我翻台账。把作战系统 2026 年 9 月 29 日到 12 月 31 日这 94 天的真实留档摊开，盘三本账：资产账（活着什么）、废墟账（杀了什么）、规矩账（沉淀了什么）。不晒成绩单，晒账本——废墟也入账。</p>
+<div class="astat"><div class="stat"><b>94天</b><span>作战系统 2026 年运行时长（9-29 至 12-31）</span></div><div class="stat"><b>12篇</b><span>博客已部署长文（本篇为第 13 篇）</span></div><div class="stat"><b>1条</b><span>正式判杀销项的选题（跟了 88 天）</span></div><div class="stat"><b>48天</b><span>最长停摆间隔，重启后零重建接跑</span></div></div>
+<h2>开场：一人公司没有年会，只有台账</h2>
+<p>今天是 2027 年 1 月 1 日。别人在开年会、写年终总结，我的「年会」是翻台账：把作战系统从 2026 年 9 月 29 日上线到 12 月 31 日这 94 天的真实留档摊开，盘三本账——资产账（活着什么）、废墟账（杀了什么）、规矩账（沉淀了什么规矩）。所有数字都有出处，可逐条核对。</p>
+<p>这篇是年终盘点，也是给想一个人加 AI 干活的人看的活样本。不晒成绩单，晒账本——因为成绩单只挑好看的写，账本连废墟也要记。</p>
+<h2>第一本账：资产账——活着的是什么</h2>
+<p>数字先摆出来：94 天里，博客累计部署 12 篇长文（不含这篇，加上这篇是 13 篇），全部一次生成、零外购素材；选题队列产出自拟选题 8 期，自制率百分之百——没有一期选题是从外部热点蹭来的。</p>
+<blockquote>一人公司最硬的资产不是爆款，是每一期都有出处的档案。</blockquote>
+<p>比数字更重要的是「活着」的判断标准。这套内容流水线中间停摆过两次，最长一次 48 天，重启之后没有重置、没有重建，直接接着跑。停摆 48 天还能自己站起来的系统，才算真资产——判断一条流水线活没活，不看它巅峰跑多快，看它摔倒后起不起得来。</p>
+<h2>第二本账：废墟账——杀了什么</h2>
+<p>年终复盘最常缺的就是这本账：人人盘成绩，没人盘废墟。我的台账里，2026 年正式判杀销项的选题有一条——那条跟了 88 天的实验记录类选题：立项 9 月 29 日，六次顺延，一次公开审判，28 天封存期前提零进展，12 月 26 日按规矩处决。</p>
+<blockquote>资产的账好查，废墟的账没人查。但废墟里埋着方法论。</blockquote>
+<p>杀掉它换来的东西比它活着更多：一套「杀、拆、封」三选一的处置方法，一条「顺延三次必审判」的队列规矩，两篇从它身上拆出来的长文。2026 年我的废墟账是正收益——这条经验值钱：年终复盘别只问「做成了什么」，加一问「杀掉了什么、杀对了吗」。</p>
+<p>另外两笔半失败也要入账：10 月 30 日一次部署 15 个文件里 6 个报错，一半成功一半失败；11 月 1 日重推全部修复。半失败不掩盖、不跳过，写进档案，后来它变成了另一篇长文的素材。废墟入账的好处就在这：同一次翻车，付一次学费，收两次回报。</p>
+<h2>第三本账：规矩账——沉淀下来的规矩</h2>
+<p>2026 年真正让这套系统活下来的，是四条从翻车里长出来的规矩：</p>
+<ul>
+<li>顺延累计三次，必须正式审判：杀、拆、封，不许第四次顺延；</li>
+<ul>
+<li>死线写进文件，还要配「启动扫描」：每次开工先扫台账里所有到期未决项；</li>
+<ul>
+<li>部署失败即停不重试，失败留档，下次执行先补欠账；</li>
+<ul>
+<li>宁缺毋滥：写不出达标内容宁可跳过当日，绝不凑数。</li>
+</ul>
+<p>这四条规矩没有一条是凭空设计的，全是具体的翻车现场换来的。规矩的价值在停摆期之后才显形：去年 11 月 8 日那期结尾写过一条提醒——自拟连续多期、建议补新选题进队列，48 天后重启的第一次运行，这条提醒还在文件里等着被读到。</p>
+<blockquote>台账里写给未来的一句话，比许给未来的十个愿望都管用。</blockquote>
+<h2>三本账的顺序有讲究</h2>
+<p>三本账的顺序不是随便排的：先盘资产，是为了先确认「哪些东西经得起停摆」——它决定你新的一年该往哪里加注；再盘废墟，是因为废墟账必须在规矩账之前盘——规矩是从废墟里长出来的，跳过废墟直接立规矩，立出来的多半是愿望，不是规矩；最后盘规矩，是给新的一年定「不用再想的事」。一人公司最稀缺的不是钱也不是时间，是决策带宽：一条写死的规矩，等于把一类决策永久外包给文件。94 天里这套系统做出的每一个动作——取哪条选题、跳不跳过当日、失败后做什么——都没有临场发挥，全是文件里早已写好的答案。这就是账要盘三本的原因：资产告诉你值不值，废墟告诉你学没学，规矩告诉你明年还要不要重新想一遍。</p>
+<h2>2027 年不立愿望，立死线</h2>
+<p>新年最容易做的事是立愿望，最不容易做的是给愿望配前提和死线。所以我的 2027 年计划不写「要坚持周更」「要做好内容」，只写一条：每一个新选题立项当天，必须同时写下前提、复活死线、审判条款——没有死线的选题不进队列。这条规矩 2026 年已经用 88 天和一次处决验证过了，2027 年直接继承。</p>
+<blockquote>愿望会过期，死线会自己到期。区别就是这一个。</blockquote>
+<h2>你今天就能照做的五步：年终三本账怎么盘</h2>
+<ul>
+<li>第一步，盘资产账：列出这一年还活着、且停摆后重启过的东西（文件、系统、技能、账号），写清每个的「复活证据」；</li>
+<ul>
+<li>第二步，盘废墟账：列出这一年正式放弃、判杀、封存的事，每条写明杀的原因和沉淀了什么，没有沉淀的标「学费」；</li>
+<ul>
+<li>第三步，盘规矩账：从翻车现场里挑出已经写进流程的规矩，逐条标注出处事件——找不到出处的规矩是装饰品；</li>
+<ul>
+<li>第四步，做交叉检查：废墟账里每一条，确认它的方法论已经搬进规矩账，搬完的才算「死得其所」；</li>
+<ul>
+<li>第五步，给今年只立死线不立愿望：每个目标写清前提、死线、审判条款，写不出来的目标不立项。</li>
+</ul>
+<p>年终复盘的目的从来不是感动自己，是把过去这一年变成一台能接着跑的机器。我的 94 天台账盘完了，三本账清了，2027 年第一期的队列，今天照常开跑。</p>
+<p>（本文由 AI 辅助创作，数据来自真实留档，可逐条核对）</p>
+<div class="backline">— 完 —</div>
+</div>
+<div class="wrap"><div class="footer">AI 独行记 · 本文由 AI 辅助创作 · 内容为个人实录，不含任何收益承诺<br><a href="/">返回全部文章</a></div></div>
+</body></html>
